@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071d2b">
+<title>Размножавање | Биологија — Калуз</title>
+<style>
+:root{--bg:#071d2b;--panel:#102c3b;--panel2:#153849;--mint:#72e2c1;--blue:#78bfff;--text:#eef8f7;--muted:#b5c9ce;--line:#285064;--gold:#ffd77c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#164354 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}.top{position:sticky;top:0;z-index:20;background:#071d2beF;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2px}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--mint),var(--blue));display:grid;place-items:center;color:#06212a;font-size:21px}.links{display:flex;gap:8px;flex-wrap:wrap}.links button,.btn{border:1px solid var(--line);background:#102d3d;color:var(--text);padding:9px 14px;border-radius:12px;cursor:pointer;font:inherit;transition:.2s}.links button:hover,.links button.active,.btn.primary{background:var(--mint);color:#06242b;border-color:var(--mint);font-weight:750}.menu{display:none}
+main{min-height:75vh}.page{display:none;padding:46px 0 70px;animation:fade .35s ease}.page.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center;padding:22px 0 36px}.eyebrow{color:var(--mint);text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}.hero h1{font-size:clamp(36px,6vw,66px);line-height:1.08;margin:12px 0 18px;letter-spacing:-1.8px}.hero p,.muted{color:var(--muted)}.hero-art{min-height:300px;display:grid;place-items:center;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,#12394a,#0b2635)}.orb{width:170px;height:170px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe6aa,#f3a7b2 45%,#a35d91 80%);box-shadow:0 0 70px #e99eb866;position:relative;animation:float 4s ease-in-out infinite}.orb:after{content:"";position:absolute;inset:18px;border:2px solid #fff8;border-radius:50%}.cell-dot{position:absolute;width:16px;height:16px;border-radius:50%;background:#8df2d2;box-shadow:0 0 20px #8df2d2;animation:orbit 8s linear infinite}.cell-dot:nth-child(2){transform:translate(120px,-65px)}.cell-dot:nth-child(3){transform:translate(-125px,75px);animation-delay:-3s}.cell-dot:nth-child(4){transform:translate(90px,100px);animation-delay:-5s}@keyframes float{50%{transform:translateY(-12px)}}@keyframes orbit{to{rotate:360deg}}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0}.card{background:linear-gradient(150deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:22px}.card h3{margin:5px 0 8px}.icon{font-size:28px}.section-title{font-size:clamp(27px,4vw,38px);margin:0 0 8px}.callout{border-left:4px solid var(--mint);background:#123444;padding:16px 18px;border-radius:0 14px 14px 0;margin:20px 0}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{padding:18px;border:1px solid var(--line);border-radius:16px;background:#0d2938}.num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:10px;background:var(--mint);color:#05242b;font-weight:900;margin-bottom:10px}
+.diagram{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;background:#0d2938;border:1px solid var(--line);padding:26px;border-radius:22px;margin:22px 0}.egg{width:125px;height:125px;border-radius:50%;background:radial-gradient(circle at 38% 32%,#fff1c8,#ffbd9e 48%,#d9779b);box-shadow:0 0 38px #f6a2b955;display:grid;place-items:center;color:#572e52;font-size:12px;font-weight:800}.sperm{display:flex;align-items:center;gap:0;animation:swim 3.8s ease-in-out infinite}.head{width:23px;height:32px;border-radius:60% 60% 45% 45%;background:linear-gradient(140deg,#b5f4e3,#3ba9a4);transform:rotate(35deg)}.tail{width:90px;height:3px;background:var(--mint);border-radius:100%;transform:rotate(15deg);transform-origin:left;animation:tail .5s ease-in-out infinite alternate}@keyframes tail{to{transform:rotate(-15deg)}}@keyframes swim{50%{translate:20px -8px}}.arrow{font-size:26px;color:var(--mint)}
+.video{aspect-ratio:16/9;width:100%;border:1px solid var(--line);border-radius:18px;background:#0d2938;display:grid;place-items:center;text-align:center;padding:24px}.video a{color:var(--mint);font-weight:700}
+.quizbox{max-width:780px}.qcard{margin:18px 0;padding:22px;border-radius:18px;border:1px solid var(--line);background:#102d3d}.options{display:grid;gap:9px;margin-top:14px}.option{display:flex;gap:10px;align-items:flex-start;padding:11px 13px;border:1px solid var(--line);border-radius:12px;cursor:pointer}.option:hover{border-color:var(--mint)}input[type=radio]{accent-color:var(--mint);margin-top:6px}.answer{width:100%;min-height:76px;resize:vertical;background:#071d2b;border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--text);font:inherit}.result{padding:20px;background:#123b3b;border:1px solid #347c6c;border-radius:18px;margin-top:20px}.small{font-size:13px;color:var(--muted)}footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);text-align:center}.author{color:var(--mint);font-weight:750}.pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:5px 11px;color:var(--muted);font-size:13px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.grid,.steps{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}.links{width:100%}.links button{flex:1;padding:8px 7px;font-size:13px}.hero-art{min-height:240px}.page{padding-top:30px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+<div class="brand"><div class="logo">✦</div><span>БИОЛОГИЈА <span style="color:var(--mint)">/ УЧИОНИЦА</span></span></div>
+<nav class="links" aria-label="Главни мени">
+<button class="active" data-page="home">Почетна</button><button data-page="lesson">Лекција</button><button data-page="fertilization">Опођење</button><button data-page="quiz">Квиз</button>
+</nav></div></header>
+<main class="wrap">
+<section class="page active" id="home">
+<div class="hero"><div><div class="eyebrow">Биологија • 5. разред</div><h1>Размножавање<br><span style="color:var(--mint)">човека</span></h1><p>Упознај полне ћелије, сазнај како настају и како долази до оплођења. Лекција је написана једноставно, научно тачно и примерено узрасту.</p><button class="btn primary" onclick="showPage('lesson')">Започни лекцију →</button> <span class="pill">Интерактивно учење</span></div>
+<div class="hero-art" aria-label="Стилизована илустрација ћелије"><div class="orb"></div><i class="cell-dot"></i><i class="cell-dot"></i><i class="cell-dot"></i></div></div>
+<h2 class="section-title">Шта ћеш научити?</h2><div class="grid">
+<article class="card"><div class="icon">🧬</div><h3>Полне ћелије</h3><p class="muted">Упознаћеш сперматозоид и јајну ћелију и сазнати где настају.</p></article>
+<article class="card"><div class="icon">🔬</div><h3>Оплођење</h3><p class="muted">Научићеш шта се дешава када се мушка и женска полна ћелија споје.</p></article>
+<article class="card"><div class="icon">📝</div><h3>Провери знање</h3><p class="muted">Реши 10 питања и на крају погледај свој резултат.</p></article></div>
+<div class="callout"><b>Важно:</b> Размножавање је природан биолошки процес. Сва тела се развијају различитим темпом, а питања о телу и здрављу увек можеш да поставиш одраслој особи од поверења или наставнику.</div>
+</section>
+<section class="page" id="lesson">
+<div class="eyebrow">01 / Основе</div><h1 class="section-title">Полне ћелије и њихово настајање</h1>
+<p class="muted">Код човека у размножавању учествују две врсте полних ћелија: сперматозоиди и јајне ћелије. Оне носе наследне информације родитеља.</p>
+<div class="grid">
+<article class="card"><div class="icon">🔹</div><h3>Сперматозоиди</h3><p>Сперматозоиди су мушке полне ћелије. Стварају се у семеницима, који се налазе у мошницама. Веома су мали и имају главу и репић који им помаже да се крећу.</p></article>
+<article class="card"><div class="icon">🟠</div><h3>Јајне ћелије</h3><p>Јајне ћелије су женске полне ћелије. Сазревају у јајницима. Веће су од сперматозоида и садрже хранљиве материје важне за почетни развој.</p></article>
+<article class="card"><div class="icon">🧩</div><h3>Наследне информације</h3><p>Свака полна ћелија носи половину наследног материјала потребног за настанак новог организма.</p></article></div>
+<h2 class="section-title">Како настају?</h2><div class="steps">
+<div class="step"><div class="num">1</div><b>У семеницима</b><p class="muted">Од пубертета, у семеницима се непрекидно стварају сперматозоиди.</p></div>
+<div class="step"><div class="num">2</div><b>У јајницима</b><p class="muted">Јајне ћелије се развијају у јајницима. Обично једна сазрева током једног менструалног циклуса.</p></div>
+<div class="step"><div class="num">3</div><b>Пубертет</b><p class="muted">Пубертет је период одрастања у коме тело постепено сазрева и мења се.</p></div></div>
+<div class="callout"><b>Запамти:</b> Сперматозоиди настају у семеницима, а јајне ћелије сазревају у јајницима.</div>
+</section>
+<section class="page" id="fertilization">
+<div class="eyebrow">02 / Процес</div><h1 class="section-title">Како долази до оплођења?</h1>
+<p>Оплођење је спајање мушке полне ћелије (сперматозоида) и женске полне ћелије (јајне ћелије). Код човека се најчешће дешава у јајоводу.</p>
+<div class="diagram"><div class="sperm"><div class="head"></div><div class="tail"></div></div><div class="arrow">→</div><div class="egg">ЈАЈНА<br>ЋЕЛИЈА</div></div>
+<h2 class="section-title">Пут до оплођења — корак по корак</h2>
+<div class="steps">
+<div class="step"><div class="num">1</div><b>Ослобађање јајне ћелије</b><p class="muted">Током овулације, зрела јајна ћелија напушта јајник и улази у јајовод.</p></div>
+<div class="step"><div class="num">2</div><b>Пут сперматозоида</b><p class="muted">После полног односа, сперматозоиди могу да доспеју у женски полни систем и крећу се кроз грлић материце и материцу ка јајоводу.</p></div>
+<div class="step"><div class="num">3</div><b>Спајање ћелија</b><p class="muted">Ако сперматозоид стигне до јајне ћелије у одговарајућем тренутку, један може да уђе у њу. Тада долази до оплођења.</p></div></div>
+<div class="callout"><b>Шта настаје?</b> После оплођења настаје зигот — прва ћелија новог организма. Она почиње да се дели и развија. Ако се развој настави, заметак се касније развија у материци.</div>
+<h2 class="section-title">Кратко поновимо</h2><div class="card"><p>• Сперматозоид је мушка полна ћелија.</p><p>• Јајна ћелија је женска полна ћелија.</p><p>• Оплођење се најчешће дешава у јајоводу.</p><p>• Спојем полних ћелија настаје зигот.</p></div>
+</section>
+<section class="page" id="quiz">
+<div class="eyebrow">03 / Провера знања</div><h1 class="section-title">Квиз: 10 питања</h1><p class="muted">Нека питања имају понуђене одговоре, а нека траже да самостално напишеш одговор. Резултат се приказује тек када завршиш.</p>
+<form id="quizForm" class="quizbox">
+<div class="qcard"><b>1. Како се назива мушка полна ћелија?</b><div class="options"><label class="option"><input type="radio" name="q1" value="a"> Јајна ћелија</label><label class="option"><input type="radio" name="q1" value="b"> Сперматозоид</label><label class="option"><input type="radio" name="q1" value="c"> Зигот</label></div></div>
+<div class="qcard"><b>2. Где настају сперматозоиди?</b><div class="options"><label class="option"><input type="radio" name="q2" value="a"> У семеницима</label><label class="option"><input type="radio" name="q2" value="b"> У јајницима</label><label class="option"><input type="radio" name="q2" value="c"> У плућима</label></div></div>
+<div class="qcard"><b>3. Напиши како се назива женска полна ћелија.</b><textarea class="answer" name="q3" placeholder="Упиши одговор..."></textarea></div>
+<div class="qcard"><b>4. Где сазревају јајне ћелије?</b><div class="options"><label class="option"><input type="radio" name="q4" value="a"> У семеницима</label><label class="option"><input type="radio" name="q4" value="b"> У јајницима</label><label class="option"><input type="radio" name="q4" value="c"> У срцу</label></div></div>
+<div class="qcard"><b>5. Како се назива спајање сперматозоида и јајне ћелије?</b><textarea class="answer" name="q5" placeholder="Упиши одговор..."></textarea></div>
+<div class="qcard"><b>6. Где се код човека најчешће дешава оплођење?</b><div class="options"><label class="option"><input type="radio" name="q6" value="a"> У јајоводу</label><label class="option"><input type="radio" name="q6" value="b"> У желуцу</label><label class="option"><input type="radio" name="q6" value="c"> У мокраћној бешици</label></div></div>
+<div class="qcard"><b>7. Шта настаје непосредно после оплођења?</b><div class="options"><label class="option"><input type="radio" name="q7" value="a"> Нервна ћелија</label><label class="option"><input type="radio" name="q7" value="b"> Зигот</label><label class="option"><input type="radio" name="q7" value="c"> Крвна плочица</label></div></div>
+<div class="qcard"><b>8. Наведи две полне ћелије које учествују у оплођењу.</b><textarea class="answer" name="q8" placeholder="Упиши оба назива..."></textarea></div>
+<div class="qcard"><b>9. Тачно или нетачно: сперматозоид има репић који му помаже у кретању.</b><div class="options"><label class="option"><input type="radio" name="q9" value="t"> Тачно</label><label class="option"><input type="radio" name="q9" value="n"> Нетачно</label></div></div>
+<div class="qcard"><b>10. Шта је пубертет?</b><textarea class="answer" name="q10" placeholder="Објасни својим речима..."></textarea></div>
+<button type="submit" class="btn primary">Заврши квиз и прикажи резултат</button>
+</form><div id="result" class="result" hidden aria-live="polite"></div>
+</section>
+</main>
+<footer><div class="wrap">Образовни материјал из биологије • За 5. разред<br>Аутор: <span class="author">Огњен Обућина (Kaluz)</span><div class="small">Садржај је поједностављен за учење и не замењује наставни уџбеник.</div></div></footer>
+<script>
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.links button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});if(id!=='quiz')document.getElementById('result').hidden=true}
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+const form=document.getElementById('quizForm');
+const keys={q1:'b',q2:'a',q4:'b',q6:'a',q7:'b',q9:'t'};
+const normalize=s=>s.toLocaleLowerCase('sr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[.,!?]/g,'').trim();
+const textAnswers={
+q3:a=>['jajna celija','jajna ćelija'].includes(a),
+q5:a=>a.includes('oplod'),
+q8:a=>a.includes('spermatozoid')&&a.includes('jajna'),
+q10:a=>(a.includes('odrast')||a.includes('razvoj'))&&(a.includes('telo')||a.includes('sazrev'))
+};
+form.addEventListener('submit',e=>{e.preventDefault();let score=0,details=[];for(const [q,ans] of Object.entries(keys)){const v=form.querySelector(`input[name="${q}"]:checked`)?.value;let ok=v===ans;if(ok)score++;details.push(`${q.slice(1)}. ${ok?'Тачно':'Нетачно'}`)}
+for(const [q,check] of Object.entries(textAnswers)){const v=normalize(form.elements[q].value);const ok=check(v);if(ok)score++;details.push(`${q.slice(1)}. ${ok?'Тачно':'Провери одговор'}`)}
+const r=document.getElementById('result');r.hidden=false;r.innerHTML=`<h2>Твој резултат: ${score}/10</h2><p>${score>=9?'Одлично! Сјајно познајеш лекцију.':score>=7?'Врло добро! Још мало понови.':score>=5?'Добар почетак! Прочитај лекцију још једном.':'Само полако — врати се на лекцију и покушај поново.'}</p><p><b>Преглед питања:</b></p><p>${details.join('<br>')}</p><p class="small">Одговори на питања отвореног типа проверавају се једноставним кључним речима, па понекад тачан одговор формулисан другачије може бити означен као „провери одговор“.</p><button class="btn" type="button" onclick="form.reset();document.getElementById('result').hidden=true;window.scrollTo({top:0,behavior:'smooth'})">Покушај поново</button>`;r.scrollIntoView({behavior:'smooth',block:'center'})});
+</script>
+</body></html>
